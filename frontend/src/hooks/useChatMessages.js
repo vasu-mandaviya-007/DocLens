@@ -7,7 +7,7 @@ export function useChatMessages(notebookId, isDocReady, docStatus, questionsExha
     const [messages, setMessages] = useState([]); 
     const [input, setInput] = useState("");
     const [isTyping, setIsTyping] = useState(false);
-    const [isChatLoading, setIsChatLoading] = useState(true);
+    const [isChatLoading, setIsChatLoading] = useState(true); 
 
     const pendingTextRef = useRef("");
     const flushTimeoutRef = useRef(null);

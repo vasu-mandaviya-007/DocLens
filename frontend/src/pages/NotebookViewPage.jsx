@@ -58,7 +58,7 @@ const NotebookViewPage = () => {
 
     const { pageLoading, doc, setDoc, documentUrl, setDocumentUrl, title, setTitle } = useNotebookData(notebook_id);
 
-    useDocumentStatusPolling(notebook_id, doc, setDoc, setDocumentUrl);
+    useDocumentStatusPolling(notebook_id, doc, setDoc, setDocumentUrl); 
 
 
     const isDocReady = doc?.status === "ready";
