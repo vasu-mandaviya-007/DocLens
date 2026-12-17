@@ -176,7 +176,7 @@ NUM_CANDIDATES_MULTIPLIER = 10
 MMR_LAMBDA = 0.6
 VECTOR_INDEX_NAME = "notebook_chunks_vector_index"
 
-
+_OPTIONAL_META_KEYS = ("page", "start_line", "end_line", "section")
 
 def _build_metadata(
     notebook_id: str, document_id: str, filename: str, chunk: dict, index: int
